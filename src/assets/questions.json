@@ -1,0 +1,524 @@
+{
+    "questions": [
+        {
+            "id": "q1",
+            "text": "{nombre} toma 1 trago por cada mascota que tengas",
+            "category": "tomar"
+        },
+        {
+            "id": "q2",
+            "text": "{nombre} toma 2 tragos por cada hermano o hermana que tengas",
+            "category": "tomar"
+        },
+        {
+            "id": "q3",
+            "text": "{nombre} toma 1 trago por cada tatuaje que tengas (aunque sea chico)",
+            "category": "tomar"
+        },
+        {
+            "id": "q4",
+            "text": "{nombre} regala 2 tragos al más prendido del carrete",
+            "category": "regalar"
+        },
+        {
+            "id": "q5",
+            "text": "{nombre} regala 3 tragos a quien creas que tiene mejor sentido del humor",
+            "category": "regalar"
+        },
+        {
+            "id": "q6",
+            "text": "{nombre} regala 1 trago a cada persona que esté usando reloj ahora mismo",
+            "category": "regalar"
+        },
+        {
+            "id": "q7",
+            "text": "{nombre} reparte 5 tragos como quieras entre los demás jugadores",
+            "category": "regalar"
+        },
+        {
+            "id": "q8",
+            "text": "{nombre} regala 2 tragos al más piola del grupo",
+            "category": "regalar"
+        },
+        {
+            "id": "q9",
+            "text": "{nombre} debe mirar por 5 segundos a la persona que más apunten a la cuenta de 3. Si alguno se pone nervioso, toma 3 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q10",
+            "text": "{nombre} debe contar un chiste, si nadie se ríe toma 2 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q11",
+            "text": "{nombre} regala 4 tragos a quien llegó último al carrete",
+            "category": "regalar"
+        },
+        {
+            "id": "q12",
+            "text": "{nombre} regala 3 tragos a la persona que el grupo considera más peligrosa con alcohol",
+            "category": "regalar"
+        },
+        {
+            "id": "q13",
+            "text": "{nombre} regala 2 tragos a la pareja que el grupo cree que tiene más posibilidades de comerse esta noche",
+            "category": "regalar"
+        },
+        {
+            "id": "q14",
+            "text": "{nombre} debe pedirle matrimonio, de forma exagerada y dramática, a la persona que elija el grupo",
+            "category": "desafio"
+        },
+        {
+            "id": "q15",
+            "text": "JUEGO: {nombre} empieza la ronda. Tipos de besos (ej: piquito). El que repita o se quede en blanco, toma 2 tragos",
+            "category": "juego"
+        },
+        {
+            "id": "q16",
+            "text": "JUEGO: {nombre} empieza la ronda. Partes del cuerpo humano (ej: brazo). El que falle, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q17",
+            "text": "JUEGO: {nombre} empieza la ronda. Marcas de cerveza (ej: Heineken). El que repita, toma 2 tragos",
+            "category": "juego"
+        },
+        {
+            "id": "q18",
+            "text": "JUEGO: {nombre} empieza la ronda. Formas de decirle al acto sexual sin decir la palabra directa (ej: coito). El que se quede pensando, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q19",
+            "text": "JUEGO: {nombre} empieza la ronda. Géneros musicales (ej: rock). El que falle, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q20",
+            "text": "JUEGO: {nombre} empieza la ronda. Nombres de mujer que al cambiar la terminación pasan a hombre (ej: Manuela → Manuel). El que no sepa, toma 2 tragos",
+            "category": "juego"
+        },
+        {
+            "id": "q21",
+            "text": "JUEGO: {nombre} empieza la ronda. Marcas de pisco chileno (ej: Alto del Carmen). El que repita, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q22",
+            "text": "JUEGO: {nombre} empieza la ronda. Tragos (ej: piscola). El que falle, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q23",
+            "text": "JUEGO: {nombre} empieza la ronda. Apodos comunes en Chile (ej: el Pelao). El que repita, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q24",
+            "text": "JUEGO: {nombre} empieza la ronda. Cosas que se hacen en una previa (ej: jugar a las cartas). El que se quede en blanco, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q25",
+            "text": "JUEGO: {nombre} empieza la ronda. Marcas de autos (ej: Toyota). El que no sepa, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q26",
+            "text": "JUEGO: {nombre} empieza la ronda. Palabras para alguien muy curado (ej: raja). El que falle, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q27",
+            "text": "JUEGO: {nombre} empieza la ronda. Canciones típicas de carrete (ej: La Noche). El que repita, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q28",
+            "text": "JUEGO: {nombre} empieza la ronda. Lugares donde uno puede terminar después del carrete (ej: casa de un amigo). El que falle, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q29",
+            "text": "JUEGO: {nombre} empieza la ronda. Frases para coquetear (ej: ¿y tú venís seguido por acá?). El que no sepa, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q30",
+            "text": "JUEGO: {nombre} empieza la ronda. Marcas de bebidas o energéticas (ej: Red Bull). El que repita, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q31",
+            "text": "JUEGO: {nombre} empieza la ronda. Formas de decir que alguien es atractivo (ej: mino/mina). El que falle, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q32",
+            "text": "JUEGO: {nombre} empieza la ronda. Excusas para irse de un carrete (ej: mañana trabajo). El que no sepa, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q33",
+            "text": "JUEGO: {nombre} empieza la ronda. Cosas que no se deben decir curado (ej: yo pago la próxima). El que repita, toma",
+            "category": "juego"
+        },
+        {
+            "id": "q34",
+            "text": "JUEGO: {nombre} empieza la ronda. Géneros musicales de fiesta (ej: cumbia). El que falle, fondo",
+            "category": "juego"
+        },
+        {
+            "id": "q45",
+            "text": "{nombre} elige a dos personas y les regala 1 trago a cada una",
+            "category": "regalar"
+        },
+        {
+            "id": "q46",
+            "text": "{nombre} elige a dos personas y les regala 2 tragos a cada una",
+            "category": "regalar"
+        },
+        {
+            "id": "q47",
+            "text": "{nombre} elige a dos personas que estén sentadas juntas y les regala 1 trago a cada una",
+            "category": "regalar"
+        },
+        {
+            "id": "q48",
+            "text": "{nombre} elige a dos personas que crea que hacen buena dupla y les regala 2 tragos a cada una",
+            "category": "regalar"
+        },
+        {
+            "id": "q49",
+            "text": "{nombre} elige a dos personas que no hayan tomado mucho y les regala 1 trago a cada una",
+            "category": "regalar"
+        },
+        {
+            "id": "q50",
+            "text": "{nombre} elige a dos personas prendidas y les regala 3 tragos a cada una",
+            "category": "regalar"
+        },
+        {
+            "id": "q51",
+            "text": "{nombre} elige a dos personas que se estén mirando más de la cuenta y les regala 2 tragos a cada una",
+            "category": "regalar"
+        },
+        {
+            "id": "q52",
+            "text": "{nombre} elige a dos personas que crea que podrían terminar juntas esta noche y les regala 2 tragos a cada una",
+            "category": "regalar"
+        },
+        {
+            "id": "q53",
+            "text": "{nombre} elige a dos personas al azar y les regala 1 trago a cada una",
+            "category": "regalar"
+        },
+        {
+            "id": "q54",
+            "text": "{nombre} elige a dos personas y decide si les regala 1 o 2 tragos a cada una",
+            "category": "regalar"
+        },
+        {
+            "id": "q55",
+            "text": "{nombre} debe quedarse en silencio por 20 segundos mirando al grupo. Si habla antes, toma 2 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q56",
+            "text": "{nombre} debe cruzar los brazos con la persona que el grupo elija y ambos tomar 1 trago al mismo tiempo",
+            "category": "desafio"
+        },
+        {
+            "id": "q57",
+            "text": "{nombre} debe decir tres verdades y una mentira. El grupo decide cuál es la mentira; si aciertan, {nombre} toma 2 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q58",
+            "text": "{nombre} debe brindar con la persona que el grupo elija sin decir ninguna palabra. Si alguien habla, toma 1 trago",
+            "category": "desafio"
+        },
+        {
+            "id": "q59",
+            "text": "{nombre} debe sentarse de espalda al grupo por 15 segundos. Si se da vuelta antes, toma 2 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q60",
+            "text": "{nombre} debe decir el nombre completo de la persona que el grupo elija. Si se equivoca, toma 2 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q61",
+            "text": "{nombre} debe chocar los vasos con la persona que el grupo elija y ambos tomar 1 trago sin mirarse",
+            "category": "desafio"
+        },
+        {
+            "id": "q62",
+            "text": "{nombre} debe elegir una palabra prohibida. El primero que la diga en la próxima ronda toma 2 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q63",
+            "text": "{nombre} debe describirse a sí mismo en tres palabras. Si el grupo no está de acuerdo, toma 2 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q64",
+            "text": "{nombre} debe decir algo bueno de la persona que el grupo elija. Si se demora más de 5 segundos, toma 1 trago",
+            "category": "desafio"
+        },
+        {
+            "id": "q65",
+            "text": "{nombre} debe levantar su vaso al mismo tiempo que la persona que el grupo elija. Si no se coordinan, ambos toman 2 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q66",
+            "text": "{nombre} debe elegir a alguien para que decida si toma 1 o 3 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q67",
+            "text": "{nombre} toma 1 trago por cada vez que ha llegado atrasado a un carrete",
+            "category": "tomar"
+        },
+        {
+            "id": "q68",
+            "text": "{nombre} toma 2 tragos si alguna vez ha perdido algo importante estando curado",
+            "category": "tomar"
+        },
+        {
+            "id": "q69",
+            "text": "{nombre} toma 1 trago por cada aplicación de citas que tenga o haya tenido",
+            "category": "tomar"
+        },
+        {
+            "id": "q70",
+            "text": "{nombre} toma 2 tragos si hoy dijo “solo voy a tomar una”",
+            "category": "tomar"
+        },
+        {
+            "id": "q71",
+            "text": "{nombre} toma 1 trago por cada persona sentada a su lado",
+            "category": "tomar"
+        },
+        {
+            "id": "q72",
+            "text": "{nombre} toma 3 tragos si alguna vez ha escrito a un ex estando curado",
+            "category": "tomar"
+        },
+        {
+            "id": "q73",
+            "text": "{nombre} toma 1 trago por cada carrete al que fue sin ganas y terminó prendido",
+            "category": "tomar"
+        },
+        {
+            "id": "q74",
+            "text": "{nombre} toma 2 tragos si alguna vez juró que no estaba tan curado",
+            "category": "tomar"
+        },
+        {
+            "id": "q75",
+            "text": "{nombre} toma 1 trago por cada vaso que haya tomado hoy",
+            "category": "tomar"
+        },
+        {
+            "id": "q76",
+            "text": "{nombre} toma 2 tragos si alguna vez mezcló más de tres tipos de alcohol en una noche",
+            "category": "tomar"
+        },
+        {
+            "id": "q77",
+            "text": "{nombre} toma 1 trago si mañana no tiene nada que hacer",
+            "category": "tomar"
+        },
+        {
+            "id": "q78",
+            "text": "{nombre} toma 3 tragos si mañana tiene algo importante que hacer",
+            "category": "tomar"
+        },
+        {
+            "id": "q79",
+            "text": "{nombre} toma 1 trago por cada vez que ha dicho “este es el último”",
+            "category": "tomar"
+        },
+        {
+            "id": "q80",
+            "text": "{nombre} toma 2 tragos si alguna vez se quedó dormido en un carrete",
+            "category": "tomar"
+        },
+        {
+            "id": "q81",
+            "text": "{nombre} toma 1 trago por cada persona que cree que está más curada que él/ella",
+            "category": "tomar"
+        },
+        {
+            "id": "q82",
+            "text": "{nombre} toma 2 tragos si alguna vez prometió algo curado y no lo cumplió",
+            "category": "tomar"
+        },
+        {
+            "id": "q83",
+            "text": "{nombre} toma 1 trago si está usando ropa negra",
+            "category": "tomar"
+        },
+        {
+            "id": "q84",
+            "text": "{nombre} toma 2 tragos si hoy no sabe bien cómo llegó al carrete",
+            "category": "tomar"
+        },
+        {
+            "id": "q85",
+            "text": "{nombre} toma 1 trago por cada persona con la que ha brindado hoy",
+            "category": "tomar"
+        },
+        {
+            "id": "q86",
+            "text": "{nombre} toma 3 tragos si cree que esta noche se va a alargar más de la cuenta",
+            "category": "tomar"
+        },
+        {
+            "id": "q93",
+            "text": "{nombre} debe darle un besito en la mano a la persona que elija el grupo. Si alguno de los dos rechaza, ambos toman 2 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q94",
+            "text": "{nombre} debe darle un beso en la mejilla a la persona que elija el grupo. Si alguno de los dos rechaza, ambos toman 2 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q95",
+            "text": "{nombre} debe sentarse muy cerca de la persona que elija el grupo y mantenerse ahí, sin moverse, hasta que termine el juego. Si alguno de los dos se mueve o rechaza, ambos toman 3 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q96",
+            "text": "{nombre} debe tomar 3 tragos de su vaso mientras la persona elegida por el grupo se lo da directamente en la boca. Si alguno de los dos rechaza, ambos toman 3 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q97",
+            "text": "{nombre} debe tomarse de la mano con la persona que elija el grupo durante 10 segundos. Si alguno de los dos suelta o rechaza, ambos toman 1 trago",
+            "category": "desafio"
+        },
+        {
+            "id": "q98",
+            "text": "{nombre} debe decirle algo al oído a la persona que elija el grupo. Si alguno de los dos rechaza, ambos toman 2 tragos",
+            "category": "desafio"
+        },
+        {
+            "id": "q99",
+            "text": "{nombre} debe apoyar su cabeza en el hombro de la persona que elija el grupo por 10 segundos. Si alguno de los dos rechaza, ambos toman 1 trago",
+            "category": "desafio"
+        },
+        {
+            "id": "q100",
+            "text": "{nombre} debe hacer contacto visual con la persona que elija el grupo mientras ambos toman 1 trago. Si alguno de los dos se ríe o rechaza, ambos toman 1 trago",
+            "category": "desafio"
+        },
+        {
+            "id": "q101",
+            "text": "{nombre} debe darle un abrazo corto (3 segundos) a la persona que elija el grupo. Si alguno de los dos rechaza, ambos toman 1 trago",
+            "category": "desafio"
+        },
+        {
+            "id": "q102",
+            "text": "{nombre} debe chocar la frente suavemente con la persona que elija el grupo por 3 segundos. Si alguno de los dos rechaza, ambos toman 1 trago",
+            "category": "desafio"
+        },
+        {
+            "id": "q103",
+            "text": "{nombre} debe dejar que la persona que elija el grupo le acomode algo (pelo, cuello de la polera o chaqueta). Si alguno de los dos rechaza, ambos toman 1 trago",
+            "category": "desafio"
+        },
+        {
+            "id": "q104",
+            "text": "{nombre} debe dedicarle un brindis solo a la persona que elija el grupo y luego ambos toman 1 trago. Si alguno de los dos rechaza, ambos toman 1 trago",
+            "category": "desafio"
+        },
+        {
+            "id": "q105",
+            "text": "{nombre} elige a dos personas y les regala 1 trago a cada una por ser las más prendidas del grupo",
+            "category": "regalar"
+        },
+        {
+            "id": "q106",
+            "text": "{nombre} elige a dos personas y les regala 2 tragos por ser las que menos han tomado hasta ahora",
+            "category": "regalar"
+        },
+        {
+            "id": "q107",
+            "text": "{nombre} elige a dos personas y les regala 1 trago a cada una por ser las más piola del carrete",
+            "category": "regalar"
+        },
+        {
+            "id": "q108",
+            "text": "{nombre} elige a dos personas y les regala 2 tragos porque cree que juntos harían buena dupla para carretear",
+            "category": "regalar"
+        },
+        {
+            "id": "q109",
+            "text": "{nombre} elige a dos personas y les regala 1 trago a cada una por ser las que más hablan esta noche",
+            "category": "regalar"
+        },
+        {
+            "id": "q110",
+            "text": "{nombre} elige a dos personas y les regala 2 tragos por tener más cara de seguir tomando hasta tarde",
+            "category": "regalar"
+        },
+        {
+            "id": "q111",
+            "text": "{nombre} elige a dos personas y les regala 1 trago a cada una por ser las más desordenadas del grupo",
+            "category": "regalar"
+        },
+        {
+            "id": "q112",
+            "text": "{nombre} elige a dos personas y les regala 2 tragos porque cree que están escondiendo algo esta noche",
+            "category": "regalar"
+        },
+        {
+            "id": "q113",
+            "text": "JUEGO: Cascada. {nombre} empieza. Cada jugador toma cuando el de su derecha está tomando. Nadie puede parar hasta que el primero pare. El último en parar toma 2 tragos extra",
+            "category": "juego"
+        },
+        {
+            "id": "q114",
+            "text": "JUEGO: Cascada. {nombre} inicia la ronda. Se toma en cadena y nadie puede cortar antes que el primero. El que rompa la cascada, toma 3 tragos",
+            "category": "juego"
+        },
+        {
+            "id": "q115",
+            "text": "JUEGO: Cascada. {nombre} parte tomando y todos siguen en orden. El último en dejar de tomar, toma 2 tragos adicionales",
+            "category": "juego"
+        },
+        {
+            "id": "q116",
+            "text": "JUEGO: Cascada. {nombre} comienza. Todos deben tomar mientras el de al lado esté tomando. El que se equivoque o corte antes, toma 3 tragos",
+            "category": "juego"
+        },
+        {
+            "id": "q117",
+            "text": "JUEGO: La Historia. {nombre} empieza diciendo una frase. Cada jugador agrega una frase. El que se trabe o repita, toma 2 tragos",
+            "category": "juego"
+        },
+        {
+            "id": "q118",
+            "text": "JUEGO: La Historia. {nombre} inicia el cuento. La historia sigue en ronda. El que se quede en blanco, toma 3 tragos",
+            "category": "juego"
+        },
+        {
+            "id": "q119",
+            "text": "JUEGO: La Historia. {nombre} parte contando la primera frase. Cada uno continúa. El que rompa la coherencia de la historia, toma 2 tragos",
+            "category": "juego"
+        },
+        {
+            "id": "q120",
+            "text": "JUEGO: La Historia. {nombre} comienza. La historia debe seguir sin pausas largas. El que dude más de 5 segundos, toma 2 tragos",
+            "category": "juego"
+        }
+    ]
+}

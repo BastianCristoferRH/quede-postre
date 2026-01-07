@@ -1,0 +1,81 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>Juego en Progreso</ion-title>
+    <ion-button slot="end" fill="clear" (click)="exitGame()">
+      <ion-icon slot="icon-only" name="home"></ion-icon>
+    </ion-button>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="game-page">
+  <!-- Stats Bar -->
+  <div class="stats-bar">
+    <ion-badge>{{ statsText }}</ion-badge>
+  </div>
+
+  <!-- Current Player Display -->
+  <div class="player-section" *ngIf="currentPlayer && gameState">
+    <h2>Turno de</h2>
+    <div class="player-name-display">
+      <div
+        class="player-avatar"
+        [style.background-color]="getPlayerColor(currentPlayer.order)"
+      >
+        {{ currentPlayer.name.charAt(0).toUpperCase() }}
+      </div>
+      <h1 class="player-name">{{ currentPlayer.name }}</h1>
+    </div>
+
+    <!-- Other Players -->
+    <div class="other-players" *ngIf="getOtherPlayers().length > 0">
+      <span class="label">Otros jugadores:</span>
+      <div class="players-list">
+        <span
+          *ngFor="let player of getOtherPlayers()"
+          class="player-badge"
+          [style.background-color]="getPlayerColor(player.order)"
+        >
+          {{ player.name }}
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Question Card -->
+  <div class="question-container" [class.show]="showQuestion" *ngIf="currentQuestion">
+    <ion-card class="question-card">
+      <ion-card-header>
+        <ion-card-title>RETO</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <div class="question-text">
+          {{ formatQuestion(currentQuestion) }}
+        </div>
+      </ion-card-content>
+    </ion-card>
+  </div>
+
+  <!-- Action Button -->
+  <div class="action-button-container">
+    <ion-button
+      color="danger"
+      size="large"
+      (click)="nextQuestion()"
+      class="next-button"
+      *ngIf="gameState && gameState.isGameActive"
+    >
+      <ion-icon name="play-skip-forward"></ion-icon>
+      Siguiente
+    </ion-button>
+  </div>
+
+  <!-- Game Info -->
+  <div class="game-info" *ngIf="gameState">
+    <p>
+      Total de jugadores: <strong>{{ gameState.players.length }}</strong>
+    </p>
+    <p>
+      Preguntas totales: <strong>{{ gameState.questions.length }}</strong>
+    </p>
+  </div>
+</ion-content>

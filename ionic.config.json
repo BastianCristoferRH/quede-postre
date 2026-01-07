@@ -1,0 +1,7 @@
+{
+  "name": "quede-postre",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

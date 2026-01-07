@@ -1,0 +1,123 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="danger">
+    <ion-title>
+      <ion-icon name="wine"></ion-icon> Beber con Amigos
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="game-content">
+  <!-- FASE 1: Seleccionar cantidad de jugadores -->
+  <div *ngIf="currentPhase === 'count'" class="phase-container">
+    <div class="intro-section">
+      <div class="emoji-large">🍻</div>
+      <h1>¡Prepárate para quedar postre!</h1>
+      <p></p>
+    </div>
+
+    <div class="setup-card">
+      <div class="card-header">
+        <h2>Cantidad de Jugadores</h2>
+      </div>
+      <div class="card-content">
+        <div class="player-selector">
+          <ion-button
+            (click)="playerCount = playerCount > 2 ? playerCount - 1 : 2"
+            fill="solid"
+            size="large"
+            class="btn-minus"
+          >
+            −
+          </ion-button>
+          <div class="player-display">
+            <span class="big-number">{{ playerCount }}</span>
+            <span class="label">Jugadores</span>
+          </div>
+          <ion-button
+            (click)="playerCount = playerCount < 20 ? playerCount + 1 : 20"
+            fill="solid"
+            size="large"
+            class="btn-plus"
+          >
+            +
+          </ion-button>
+        </div>
+        <ion-button
+          color="danger"
+          size="large"
+          shape="round"
+          (click)="startNameInput()"
+          class="start-button"
+        >
+          <ion-icon name="people"></ion-icon> Continuar
+          <ion-icon name="chevron-forward"></ion-icon>
+        </ion-button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FASE 2: Ingresar nombres uno a uno -->
+  <div *ngIf="currentPhase === 'names'" class="phase-container">
+    <div class="names-header">
+      <div class="progress-info">
+        <span class="progress-text">Jugador {{ currentPlayerIndex + 1 }} de {{ playerCount }}</span>
+        <div class="progress-bar">
+          <div class="progress-fill" [style.width.%]="getProgressPercent()"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="name-input-card">
+      <div class="card-header">
+        <h2>¿Cuál es tu nombre?</h2>
+      </div>
+      <div class="card-content">
+        <div class="input-wrapper">
+          <ion-input
+            [(ngModel)]="currentPlayerName"
+            placeholder="Ingresa tu nombre"
+            type="text"
+            (keyup.enter)="addCurrentName()"
+            autofocus
+            class="name-input"
+          ></ion-input>
+        </div>
+
+        <div class="button-group">
+          <ion-button
+            fill="outline"
+            color="danger"
+            (click)="goBack()"
+            class="btn-back"
+          >
+            <ion-icon name="chevron-back"></ion-icon> Atrás
+          </ion-button>
+          <ion-button
+            color="danger"
+            size="large"
+            (click)="addCurrentName()"
+            [disabled]="!currentPlayerName.trim() || isLoading"
+            class="btn-next"
+          >
+            <ion-spinner *ngIf="isLoading" name="crescent"></ion-spinner>
+            <span *ngIf="!isLoading">
+              {{ currentPlayerIndex === playerCount - 1 ? 'Empezar Juego' : 'Siguiente' }}
+              <ion-icon *ngIf="currentPlayerIndex < playerCount - 1" name="chevron-forward"></ion-icon>
+              <ion-icon *ngIf="currentPlayerIndex === playerCount - 1" name="wine"></ion-icon>
+            </span>
+          </ion-button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mostrar nombres ya ingresados -->
+    <div class="added-players" *ngIf="currentPlayerIndex > 0">
+      <h3>Jugadores agregados:</h3>
+      <div class="players-tags">
+        <span *ngFor="let name of playerNames.slice(0, currentPlayerIndex)" class="player-tag">
+          {{ name }}
+        </span>
+      </div>
+    </div>
+  </div>
+</ion-content>
