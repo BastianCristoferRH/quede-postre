@@ -14,15 +14,19 @@ import {
   IonIcon,
   IonBadge,
   AlertController,
+  IonModal,
+  IonList,
+  IonItem,
+  IonLabel,
 } from '@ionic/angular/standalone';
 import { addIcons } from 'ionicons';
-import { playSkipForward, home } from 'ionicons/icons';
+import { playSkipForward, home, ellipsisVertical, trash, add, pencil, arrowBack } from 'ionicons/icons';
 import { GameService } from '../services/game.service';
 import { GameState, Player, Question } from '../models/game.models';
 import { Subject } from 'rxjs';
 import { takeUntil } from 'rxjs/operators';
 
-addIcons({ playSkipForward, home });
+addIcons({ playSkipForward, home, ellipsisVertical, trash, add, pencil, arrowBack });
 
 @Component({
   selector: 'app-game',
@@ -41,6 +45,10 @@ addIcons({ playSkipForward, home });
     IonCardTitle,
     IonIcon,
     IonBadge,
+    IonModal,
+    IonList,
+    IonItem,
+    IonLabel,
   ],
 })
 export class GamePage implements OnInit, OnDestroy {
@@ -49,6 +57,7 @@ export class GamePage implements OnInit, OnDestroy {
   currentQuestion: Question | null = null;
   showQuestion: boolean = false;
   statsText: string = '';
+  showPlayersModal: boolean = false;
 
   private destroy$ = new Subject<void>();
 
@@ -152,5 +161,104 @@ export class GamePage implements OnInit, OnDestroy {
   getOtherPlayers(): Player[] {
     if (!this.gameState || !this.currentPlayer) return [];
     return this.gameState.players.filter(p => p.id !== this.currentPlayer!.id);
+  }
+
+  openPlayersModal(): void {
+    this.showPlayersModal = true;
+  }
+
+  closePlayersModal(): void {
+    this.showPlayersModal = false;
+  }
+
+  async editPlayerName(player: Player): Promise<void> {
+    const alert = await this.alertController.create({
+      header: 'Editar nombre del jugador',
+      inputs: [
+        {
+          name: 'newName',
+          type: 'text',
+          placeholder: 'Nuevo nombre',
+          value: player.name,
+        },
+      ],
+      buttons: [
+        {
+          text: 'Cancelar',
+          role: 'cancel',
+        },
+        {
+          text: 'Guardar',
+          handler: (data) => {
+            if (data.newName && data.newName.trim()) {
+              this.gameService.updatePlayerName(player.id, data.newName.trim());
+            }
+          },
+        },
+      ],
+    });
+
+    await alert.present();
+  }
+
+  async removePlayer(player: Player): Promise<void> {
+    if (this.gameState && this.gameState.players.length <= 1) {
+      const alert = await this.alertController.create({
+        header: 'No se puede eliminar',
+        message: 'Debe haber al menos 1 jugador',
+        buttons: ['OK'],
+      });
+      await alert.present();
+      return;
+    }
+
+    const alert = await this.alertController.create({
+      header: `¿Eliminar a ${player.name}?`,
+      message: 'Esta acción no se puede deshacer',
+      buttons: [
+        {
+          text: 'Cancelar',
+          role: 'cancel',
+        },
+        {
+          text: 'Eliminar',
+          role: 'destructive',
+          handler: () => {
+            this.gameService.removePlayer(player.id);
+          },
+        },
+      ],
+    });
+
+    await alert.present();
+  }
+
+  async addNewPlayer(): Promise<void> {
+    const alert = await this.alertController.create({
+      header: 'Agregar nuevo jugador',
+      inputs: [
+        {
+          name: 'playerName',
+          type: 'text',
+          placeholder: 'Nombre del jugador',
+        },
+      ],
+      buttons: [
+        {
+          text: 'Cancelar',
+          role: 'cancel',
+        },
+        {
+          text: 'Agregar',
+          handler: (data) => {
+            if (data.playerName && data.playerName.trim()) {
+              this.gameService.addPlayer(data.playerName.trim());
+            }
+          },
+        },
+      ],
+    });
+
+    await alert.present();
   }
 }

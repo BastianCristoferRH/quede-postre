@@ -117,6 +117,23 @@
       }
     }
   }
+
+  .manage-players-section {
+    margin-top: 20px;
+
+    ion-button {
+      --background: rgba(255, 107, 107, 0.1);
+      --color: #ff8787;
+      --border-color: #ff8787;
+      text-transform: none;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+
+      &:hover {
+        --background: rgba(255, 107, 107, 0.2);
+      }
+    }
+  }
 }
 
 .question-container {
@@ -308,5 +325,88 @@
   }
   to {
     opacity: 1;
+  }
+}
+
+// Players Modal Styles
+.players-modal {
+  --background: linear-gradient(135deg, #0f1419 0%, #1a1f2e 100%);
+
+  .close-button-section {
+    padding: 15px 20px 0 20px;
+    margin-bottom: 10px;
+
+    ion-button {
+      --color: #ff6b6b;
+      --background: rgba(255, 107, 107, 0.1);
+      --border-color: #ff6b6b;
+      text-transform: none;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      width: 100%;
+
+      &:hover {
+        --background: rgba(255, 107, 107, 0.2);
+      }
+    }
+  }
+
+  ion-list {
+    background: transparent;
+    padding: 20px;
+
+    .player-item {
+      --background: rgba(255, 255, 255, 0.05);
+      --border-bottom: 1px solid rgba(255, 107, 107, 0.2);
+      border-radius: 12px;
+      margin-bottom: 12px;
+      padding: 15px;
+      backdrop-filter: blur(10px);
+
+      ion-label {
+        h3 {
+          color: white;
+          font-weight: 700;
+          margin: 0;
+        }
+
+        .current-badge {
+          color: #ff8787;
+          font-size: 12px;
+          font-weight: 600;
+          margin-top: 4px;
+          margin-bottom: 0;
+        }
+      }
+
+      .edit-btn {
+        --color: #4ECDC4;
+        --padding-start: 8px;
+        --padding-end: 8px;
+      }
+
+      .delete-btn {
+        --color: #ff6b6b;
+        --padding-start: 8px;
+        --padding-end: 8px;
+
+        &:disabled {
+          --color: #999;
+          opacity: 0.5;
+        }
+      }
+    }
+  }
+
+  .add-player-modal-section {
+    padding: 20px;
+
+    ion-button {
+      --background: linear-gradient(135deg, #ff6b6b 0%, #ff8787 100%);
+      --color: white;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      text-transform: none;
+    }
   }
 }

@@ -39,6 +39,14 @@
         </span>
       </div>
     </div>
+
+    <!-- Manage Players Button -->
+    <div class="manage-players-section">
+      <ion-button expand="block" fill="outline" (click)="openPlayersModal()">
+        <ion-icon name="ellipsis-vertical" slot="start"></ion-icon>
+        Gestionar Jugadores
+      </ion-button>
+    </div>
   </div>
 
   <!-- Question Card -->
@@ -79,3 +87,58 @@
     </p>
   </div>
 </ion-content>
+
+<!-- Players Management Modal -->
+<ion-modal [isOpen]="showPlayersModal" (didDismiss)="closePlayersModal()">
+  <ng-template>
+    <ion-header>
+      <ion-toolbar color="primary">
+        <ion-title>Gestionar Jugadores</ion-title>
+      </ion-toolbar>
+    </ion-header>
+    <ion-content class="players-modal">
+      <div class="close-button-section">
+        <ion-button fill="clear" (click)="closePlayersModal()">
+          <ion-icon slot="start" name="arrow-back"></ion-icon>
+          Volver
+        </ion-button>
+      </div>
+      <ion-list *ngIf="gameState && gameState.players.length > 0">
+        <ion-item *ngFor="let player of gameState.players" class="player-item">
+          <ion-label>
+            <h3>{{ player.name }}</h3>
+            <p *ngIf="currentPlayer && player.id === currentPlayer.id" class="current-badge">
+              Jugador actual
+            </p>
+          </ion-label>
+          <ion-button
+            slot="end"
+            fill="clear"
+            size="small"
+            (click)="editPlayerName(player)"
+            class="edit-btn"
+          >
+            <ion-icon slot="icon-only" name="pencil"></ion-icon>
+          </ion-button>
+          <ion-button
+            slot="end"
+            fill="clear"
+            size="small"
+            (click)="removePlayer(player)"
+            [disabled]="gameState && gameState.players.length <= 1"
+            class="delete-btn"
+          >
+            <ion-icon slot="icon-only" name="trash"></ion-icon>
+          </ion-button>
+        </ion-item>
+      </ion-list>
+      
+      <div class="add-player-modal-section">
+        <ion-button expand="block" fill="solid" (click)="addNewPlayer()">
+          <ion-icon name="add" slot="start"></ion-icon>
+          Agregar Nuevo Jugador
+        </ion-button>
+      </div>
+    </ion-content>
+  </ng-template>
+</ion-modal>

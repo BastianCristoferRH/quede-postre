@@ -131,4 +131,42 @@ export class GameService {
       this.gameState.next(state);
     }
   }
+
+  updatePlayerName(playerId: string, newName: string): void {
+    const state = this.gameState.value;
+    if (state) {
+      const player = state.players.find(p => p.id === playerId);
+      if (player) {
+        player.name = newName;
+        this.gameState.next(state);
+      }
+    }
+  }
+
+  removePlayer(playerId: string): void {
+    const state = this.gameState.value;
+    if (state && state.players.length > 1) {
+      const playerIndex = state.players.findIndex(p => p.id === playerId);
+      if (playerIndex !== -1) {
+        state.players.splice(playerIndex, 1);
+        state.players.forEach((player, index) => {
+          player.order = index;
+        });
+        this.gameState.next(state);
+      }
+    }
+  }
+
+  addPlayer(name: string): void {
+    const state = this.gameState.value;
+    if (state) {
+      const newPlayer: Player = {
+        id: `player_${Date.now()}`,
+        name: name,
+        order: state.players.length
+      };
+      state.players.push(newPlayer);
+      this.gameState.next(state);
+    }
+  }
 }
